@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-22",
+  "coverage": {
+    "date": "2026-11-22",
+    "selected_views": 97,
+    "first_package_views": 60,
+    "second_package_views": 37,
+    "scope": "Selección de evidencia arqueológica. Fotografías, dibujos y fotogramas etiquetados; retratos y fotografías sociales excluidos."
+  },
+  "media_appearances": 687,
+  "photos": 571,
+  "videos": 116,
+  "distinct_contents": 680,
+  "media_republished": true,
+  "references": [
+    {
+      "id": "DdjdDXVDLCh",
+      "title": "Jarrita trilobulada · imagen 2",
+      "url": "https://www.instagram.com/cerrodelvillar_/p/DdjdDXVDLCh/?img_index=2",
+      "account": "cerrodelvillar_",
+      "network": "instagram",
+      "date_published": "2026-09-21",
+      "date_source": "Elemento time del enlace permanente en el carrusel, verificado en Safari",
+      "summary": "El equipo identifica la jarrita en la segunda imagen del carrusel de nueve fotografías. No se confunde con otras jarras de la colección ni se le asigna inventario.",
+      "credit": "Proyecto Cerro del Villar · @cerrodelvillar_. Autoría fotográfica individual sin acreditar.",
+      "rights": "Crédito y enlace original conservados; la galería muestra únicamente los medios seleccionados de evidencia arqueológica. Sin licencia abierta general acreditada.",
+      "position": 2,
+      "archived_media_count": 9,
+      "related_document": null,
+      "date_detail": "21 de septiembre de 2026, 15:12:24 UTC según el atributo del original comprobado en la revisión recibida."
+    },
+    {
+      "id": "DOmC0TEjJdT",
+      "title": "Ánfora corintia",
+      "url": "https://www.instagram.com/cerrodelvillar_/p/DOmC0TEjJdT/",
+      "account": "cerrodelvillar_",
+      "network": "instagram",
+      "date_published": "2025-09-14",
+      "date_source": "Instagram og:description",
+      "summary": "El equipo presenta un ánfora de principios del siglo VII a. C. y propone tentativamente un contenido de aceite. Cuatro imágenes; no hay concordancia comprobada con un número de inventario.",
+      "credit": "Proyecto Cerro del Villar · @cerrodelvillar_. Autoría fotográfica individual sin acreditar.",
+      "rights": "Crédito y enlace original conservados; la galería muestra únicamente los medios seleccionados de evidencia arqueológica. Sin licencia abierta general acreditada.",
+      "position": null,
+      "archived_media_count": 4,
+      "related_document": null
+    },
+    {
+      "id": "CkMqg2Augjj",
+      "title": "Topografía de Andrew M. Wright · solo imagen 6",
+      "url": "https://www.instagram.com/the.wanax/p/CkMqg2Augjj/?img_index=6",
+      "account": "the.wanax",
+      "network": "instagram",
+      "date_published": "2022-10-26",
+      "date_source": "Instagram og:description",
+      "summary": "La sexta imagen muestra el trabajo con receptor RTK en el Cerro. El álbum completo reúne cinco proyectos: las otras cinco vistas no se atribuyen al yacimiento.",
+      "credit": "Andrew M. Wright · cuenta @the.wanax. Autoría de cámara individual no acreditada salvo indicación del original.",
+      "rights": "Crédito y enlace original conservados; la galería muestra únicamente los medios seleccionados de evidencia arqueológica. Sin licencia abierta general acreditada.",
+      "position": 6,
+      "archived_media_count": 1,
+      "related_document": "https://voices.uchicago.edu/ochre/events/"
+    },
+    {
+      "id": "Ddg4qMjDKRW",
+      "title": "MENIA · conservación y embalaje",
+      "url": "https://www.instagram.com/menia_restauracion/p/Ddg4qMjDKRW/",
+      "account": "menia_restauracion",
+      "network": "instagram",
+      "date_published": "2026-09-20",
+      "date_source": "Instagram og:description",
+      "summary": "Once fotografías del laboratorio durante la quinta campaña. Crédito de la cuenta profesional; no se atribuyen a una persona sin firma individual.",
+      "credit": "MENIA Restauración · cuenta @menia_restauracion. Autoría de cámara individual no acreditada salvo indicación del original.",
+      "rights": "Crédito y enlace original conservados; la galería muestra únicamente los medios seleccionados de evidencia arqueológica. Sin licencia abierta general acreditada.",
+      "position": null,
+      "archived_media_count": 11,
+      "related_document": null
+    },
+    {
+      "id": "DdjM1RGNrpW",
+      "title": "Sector 14 · intervención de Bartolomé Mora",
+      "url": "https://www.instagram.com/cerrodelvillar_/reel/DdjM1RGNrpW/",
+      "account": "cerrodelvillar_",
+      "network": "instagram",
+      "date_published": "2026-09-21",
+      "date_source": "Instagram og:description",
+      "summary": "Vídeo publicado por el proyecto con Bartolomé Mora sobre el testar del sector 14. El pie lo sitúa en el siglo V a. C., época púnica; no se traslada a una escena del siglo VII.",
+      "credit": "Proyecto Cerro del Villar · @cerrodelvillar_. Autoría fotográfica individual sin acreditar.",
+      "rights": "Crédito y enlace original conservados; la galería muestra únicamente los medios seleccionados de evidencia arqueológica. Sin licencia abierta general acreditada.",
+      "position": null,
+      "archived_media_count": 1,
+      "related_document": null
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Proyecto y colaboraciones",
+      "grid_links_enumerated": 132,
+      "grid_links_announced": 132,
+      "one_without_verified_content": true,
+      "extra_reel": 1,
+      "thematic_photos": 335,
+      "thematic_videos": 65
+    },
+    {
+      "name": "Chicago",
+      "grid_links_enumerated": 113,
+      "grid_links_announced": 113,
+      "thematic_photos": 195,
+      "thematic_videos": 45
+    },
+    {
+      "name": "X",
+      "own_posts_reviewed": 15,
+      "own_posts_announced": 185,
+      "external_posts": 6,
+      "coverage": "parcial",
+      "total_links": 21,
+      "one_external_documentary_only": true
+    }
+  ],
+  "authors": [],
+  "limitations": [
+    "Cobertura parcial por cuenta; no certifica un histórico universal.",
+    "Las97vistas de galería son una selección documentada, distinta de los687medios del corpus temático y del número de objetos únicos.",
+    "Revisión individual del corte385 completada:139propuestas,117archivo privado,67descartes,33documentales referenciadas,23repeticiones y6identificaciones abiertas. Histórico X parcial y un enlace Instagram inaccesible."
+  ],
+  "coverage_note": "Corte individual revisado23/11:385apariciones,139propuestas+3complementarias publicadas; no son objetos únicos. X:21enlaces,15propiosy6externos,uno sólo documental;histórico parcial.",
+  "selected_views_republished": 97,
+  "posters_prior": 16,
+  "posters_thematic_videos_recovered": 15,
+  "posters_excluded_by_theme": 1,
+  "individual_review_20261123": {
+    "date": "2026-11-23",
+    "reviewed": 385,
+    "proposed": 139,
+    "private_archive": 117,
+    "excluded": 67,
+    "documentary_reference_only": 33,
+    "repeated": 23,
+    "identification_open": 6,
+    "complementary_views": 3
+  }
+}

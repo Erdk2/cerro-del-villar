@@ -1,0 +1,6 @@
+lote_medido,lote_descrito_debajo,punto_mas_proximo,distancia_punto_a_muro_m,distancia_envolvente_convexa_a_muro_m,FID_de_muro_mas_proximo
+C9,C14,3,2.5418,2.5411,4528
+C10,C15,2,1.58,1.58,4467
+C11,C16,3,1.0032,1.0032,4467
+C12,C18,3,0.3925,0.3925,4467
+C13,C17,3,0.0056,0.0056,4650

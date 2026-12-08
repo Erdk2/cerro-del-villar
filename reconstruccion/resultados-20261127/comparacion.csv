@@ -1,0 +1,13 @@
+code,sample,location,outcrop,analysed.material,p206.204,p207.204,p208.204,p207.206,p208.206,reference
+,A/CE06642,,Cerro del Villar,Silver,18.31212,15.6463,38.4556,0.85447,2.09997,"Murillo-Barroso et al. 2016, tabla 2"
+GDM.1579,A/CE06642,NA,Cerro del Villar,Silver,18.312,15.646,38.455,0.85447,2.0999,"Murillo-Barroso et al., 2016"
+GDM.0034,"BM.1927,103",Laujar,"Los Belgas Mine, S. Gador",Galena,18.339,15.674,38.531,0.8547,2.1011,"Dayton and Dayton, 1986"
+GDM.0035,BM.40788,Gador,S. Gador,Galena,18.322,15.661,38.514,0.8548,2.1021,"Dayton and Dayton, 1986"
+GDM.0053,"NBS, 676",Sierra de Gador,NA,Galena,18.32,15.66,38.51,0.8548,2.1021,"Brill et al, 1987"
+GDM.0056,"NBS, 681",NA,"Sierra de Gador, Los Belgas mine",Galena,18.34,15.67,38.53,0.8547,2.1011,"Brill et al, 1987"
+GDM.0145,Min,Sierra de Gádor (Ga),Minersa,Galena,18.349,15.685,38.578,0.85481,2.10246,"Arribas & Tosdal, 1994"
+GDM.0146,Tolv-1,Sierra de Gádor (Ga),Tolva,Galena,18.339,15.672,38.567,0.85457,2.103,"Arribas & Tosdal, 1994"
+GDM.0997,PA13567B,Gador,Fondón 1,Galena,18.329,15.659,38.4948,0.85433,2.10015,"Montero-Ruiz & Murillo-Barroso, 2010"
+GDM.0998,PA13567C,Gador,Fondón 1,Galena,18.3417,15.671,38.5379,0.85439,2.10105,"Montero-Ruiz & Murillo-Barroso, 2010"
+GDM.0999,PA13792B, Gador,Mina Almagrera,Galena,18.3373,15.667,38.5248,0.85439,2.10085,"Montero-Ruiz & Murillo-Barroso, 2010"
+GDM.1000,PA13792C, Gador,Mina Almagrera,Galena,18.3243,15.653,38.4755,0.8542,2.09964,"Montero-Ruiz & Murillo-Barroso, 2010"

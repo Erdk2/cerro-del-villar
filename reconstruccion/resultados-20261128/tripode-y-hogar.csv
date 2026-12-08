@@ -1,0 +1,10 @@
+registro,grupo,fecha_parte,este,norte,cota,fuente,distancia_horizontal_al_tripode_m,diferencia_de_cota_m
+13.UE366.C3,Trípode,2026-09-09,369093.9957624,4059563.4660013,1.478,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=17fbf40d-da77-44f7-98e5-fc316888afe4&xsl=none,0.0,0.0
+13.UE380.C2,Sobre el hogar,2026-09-17,369094.7328796,4059562.3044212,1.62,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=e39bf7fb-909e-44fa-b435-542f7b8e46ec&xsl=none,1.376,0.142
+13.UE380.C2,Sobre el hogar,2026-09-17,369094.8507611,4059562.1413537,1.608,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=e39bf7fb-909e-44fa-b435-542f7b8e46ec&xsl=none,1.577,0.13
+13.UE380.C2,Sobre el hogar,2026-09-17,369094.9391306,4059561.9870593,1.578,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=e39bf7fb-909e-44fa-b435-542f7b8e46ec&xsl=none,1.754,0.1
+13.UE380.C3,Interior del hogar,2026-09-17,369094.8856727,4059562.4470798,1.485,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=e39bf7fb-909e-44fa-b435-542f7b8e46ec&xsl=none,1.353,0.007
+13.UE380.C3,Interior del hogar,2026-09-17,369095.0010638,4059562.5013539,1.483,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=e39bf7fb-909e-44fa-b435-542f7b8e46ec&xsl=none,1.393,0.005
+13.UE380.C3,Interior del hogar,2026-09-17,369095.1213442,4059562.3978002,1.47,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=e39bf7fb-909e-44fa-b435-542f7b8e46ec&xsl=none,1.552,-0.008
+13.UE421,Enlucido exterior,2026-09-15,369094.8236278,4059562.6570087,1.409,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=f95c13e8-c49e-48ad-bfc7-850a9da8b6e8&xsl=none,1.158,-0.069
+13.UE421,Enlucido exterior,2026-09-15,369095.0466797,4059562.659335,1.422,https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?uuid=f95c13e8-c49e-48ad-bfc7-850a9da8b6e8&xsl=none,1.325,-0.056

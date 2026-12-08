@@ -1,0 +1,5 @@
+letra,elemento,distancia_derecha_desde_lado_izquierdo_m,distancia_arriba_desde_base_C2B_m,sensibilidad_grafica_radial_m
+A,Centro de la rampa,-0.115,0.236,0.241
+B,Piedra perforada próxima,0.272,1.095,0.17
+C,Segunda piedra perforada,-0.16,1.723,0.17
+D,Pavimento exterior,4.299,4.606,0.223

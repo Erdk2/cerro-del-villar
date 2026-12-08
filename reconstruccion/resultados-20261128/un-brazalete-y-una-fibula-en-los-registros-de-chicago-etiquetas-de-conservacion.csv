@@ -1,0 +1,16 @@
+cartela_visible,unidad,cubo_impreso,registro_o_rotulo,fecha_en_etiqueta,fecha_excavacion_del_cubo,uuid_qr_leido,alcance
+15,13.UE175,C6,R16,2024-09-04,2024-09-04,,
+30,13.UE93,C2,R1,2025-07-11,2023-09-08,650282fe-12c9-474f-a98b-c79fb661b90f,
+31,13.UE220,C2,R2,2025-07-08,2024-09-06,cdd602f5-0082-447b-a3cf-9e77e8699ad5,
+32,13.UE279,C1,R2,2025-07-14,2024-09-18,a71fe3ac-709a-4d3f-a2d8-192228b3a613,
+33,13.UE195,C2,R3,2025-07-04,2024-09-04,b482139e-966b-47fa-9b61-43d888890012,
+34,13.UE91,C5,R3,2024-09-02,2024-09-02,7ab05be6-acce-420d-b11a-6af3f07bbb46,Posible huevo de avestruz en la ficha individual.
+35,13.UE199,C12,R12,2025-07-07,2024-09-18,c8b86bb9-d62e-4704-98a5-058fc2c5b12c,
+36,13.UE199,C10,R11,2025-07-02,2024-09-16,64f26b25-eb60-4552-a101-63ed83f073b9,
+37,13.UE126,C3,R10,2025-07-09,2023-09-19,70f8ecb1-9c3e-4953-a562-07e82347ff7f,
+38,13.UE33,,R7,2025-07-14,,d20c582e-ee13-4725-a573-6e9d164f5e3f,Sin cubo legible en la etiqueta.
+39,13.UE33,,R6,2025-07-02,,de21c9f1-54c6-4103-8c40-3905b553c827,Sin cubo legible en la etiqueta.
+40,13.UE169,C2,Shell,2024-09-02,2024-09-02,f5514c34-4150-43d8-af48-b816f8bb9c5e,Etiqueta genérica.
+41,,,,,,,Etiqueta cortada a la izquierda.
+…2,13.UE169,C2,S-16,2025-07-02,2024-09-02,,La cartela solo deja ver el dígito final 2.
+43,13.UE169,C2,,2025-07-02,2024-09-02,,Lectura parcial del código S de la última línea.

@@ -1,0 +1,21 @@
+Registro,Fecha del parte,Descripción de campo,Cubo explícito,Mitad explícita,Alcance
+13.UE308.R1,2026-08-25,Prisma o pieza piramidal,,,Pieza descrita como piramidal. C2 y C3 se trabajaron ese día.
+13.UE308.R2,2026-08-26,Cilindro,C4,SE,Función provisional.
+13.UE308.R3,2026-08-26,Prisma o pieza piramidal,C5,NO,Pieza descrita como piramidal.
+13.UE308.R4,2026-08-28,Prisma o pieza piramidal,C8/C10,SE,C8 y C10 recogen el mismo volumen. R7 y R8 agrupados con R9.
+13.UE308.R5,2026-08-28,Prisma o pieza piramidal,C8/C10,SE,C8 y C10 recogen el mismo volumen. R7 y R8 agrupados con R9.
+13.UE308.R6,2026-08-28,Fragmento metálico,,,Posible aleación de cobre o escoria. Sin cubo individual explícito.
+13.UE308.R7,2026-08-28,Prisma o pieza piramidal,C8/C10,SE,C8 y C10 recogen el mismo volumen. R7 y R8 agrupados con R9.
+13.UE308.R8,2026-08-28,Prisma o pieza piramidal,C8/C10,SE,C8 y C10 recogen el mismo volumen. R7 y R8 agrupados con R9.
+13.UE308.R9,2026-08-28,Cilindro,C8/C10,SE,Agrupado con R7 y R8.
+13.UE308.R10,2026-08-31,Prisma o pieza piramidal,C12,SE,"De los tres, uno muy fragmentario y dos grandes. Sin equivalencia individual de tamaños."
+13.UE308.R11,2026-08-31,Cilindro,C12,SE,Descrito en el mismo cubo que los tres prismas.
+13.UE308.R12,2026-08-31,Prisma o pieza piramidal,C12,SE,"De los tres, uno muy fragmentario y dos grandes. Sin equivalencia individual de tamaños."
+13.UE308.R13,2026-08-31,Prisma o pieza piramidal,C12,SE,"De los tres, uno muy fragmentario y dos grandes. Sin equivalencia individual de tamaños."
+13.UE308.R14,2026-09-01,Metal circular,,,Posible anillo de unos 2 cm. La narración lo sitúa al despejar la zona cerámica.
+13.UE308.R15,2026-09-01,Prisma o pieza piramidal,C13,SE,Los dos tipos de cerámica aparecen en el mismo cubo.
+13.UE308.R16,2026-09-01,Prisma o pieza piramidal,C13,SE,Los dos tipos de cerámica aparecen en el mismo cubo.
+13.UE308.R17,2026-09-01,Cilindro,C13,SE,Se discutieron las interpretaciones como pesas o toberas.
+13.UE308.R18,2026-09-01,Cilindro,C13,SE,Se discutieron las interpretaciones como pesas o toberas.
+13.UE308.R19,2026-09-01,Carbón,C14,NO,Pequeño fragmento recogido al seccionar el testigo.
+13.UE308.R20,2026-09-01,Cilindro,C13,SE,Se discutieron las interpretaciones como pesas o toberas.

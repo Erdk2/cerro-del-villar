@@ -1,0 +1,46 @@
+{
+  "id": "sector13-reconstruccion-20261117",
+  "date": "2026-11-17",
+  "title": "Reconstrucción interpretativa de un sector del poblado",
+  "period": "Segunda mitad del siglo VII a. C.; referencia: fase 2a de T09.",
+  "image": "assets/sector13-reconstruccion-20261117.png",
+  "generated_with_ai": true,
+  "validated_by_excavators": false,
+  "status": "Ilustración arquitectónica basada en documentación; no restitución métrica.",
+  "sources": [
+    {
+      "id": "T09",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf",
+      "locator": "Figura 8, p. 13; fase 2a, pp. 15–16",
+      "checked": "Texto y plano cotejados visualmente."
+    },
+    {
+      "id": "C01",
+      "url": "https://isac-assets.s3.amazonaws.com/isac-publications/24-25_Annual_Report.pdf?VersionId=Az4Kj6wTz9lSjffCl91l.n.NyUfpgz39",
+      "locator": "Figuras 4–5, p. 13 impresa / 14 PDF; interpretación, p. 14 impresa",
+      "checked": "Ortofoto y fotografía de materiales cotejadas; función comercial/artesanal preliminar."
+    }
+  ],
+  "supported": [
+    "Edificio I compartimentado y Complejo III separados por el espacio denominado provisionalmente Calle II.",
+    "Mampostería irregular conservada y evidencia de alzados de tierra; lectura de arquitectura de pequeña escala."
+  ],
+  "documented_dimensions_not_image_measurements": {
+    "street_II": "Unos 1,4 m de ancho y 8,5 m documentados.",
+    "rooms": "Se describen estancias de 1,5 m de ancho y otras de unos 2–2,4 por 3,75 m. Estas medidas orientan la ilustración; no certifican su escala."
+  },
+  "interpretations": [
+    "Alturas, acabado de paredes, cubiertas de tierra sobre madera y posición exacta de los vanos.",
+    "Volumetría y distribución visual aproximadas: no se ha digitalizado ni reproducido estancia por estancia el plano.",
+    "Planta baja ilustrada; no demuestra ausencia de pisos superiores."
+  ],
+  "visual_convention": "Los recortes limpios de las cubiertas permiten ver el interior. No representan derrumbes, patios descubiertos ni el estado actual.",
+  "omitted": [
+    "Orilla, cauces y distancia al agua sin validar.",
+    "Trazado del resto de la ciudad.",
+    "Personas, telar, barcos, muelles, mobiliario, objetos y escenas de actividad sin referencia específica."
+  ],
+  "review": "Se ha retirado el agua junto al edificio y sustituido el aspecto derruido por cortes explicativos. El resultado mantiene una distribución aproximada; no puede usarse para medir ni identificar unidades estratigráficas.",
+  "supersedes": "assets/paisaje-parcial-20261117.png",
+  "pending": "Digitalizar y separar por fases la planta, contrastar secciones y alturas, y obtener revisión del equipo excavador."
+}

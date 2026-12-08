@@ -1,0 +1,19 @@
+subdivisiones_por_tramo,calibracion,puntos_pdf_por_cm,alto_cm,nivel,litros
+16,escala impresa,9.352191162109374,59.73203325262924,cota inferior del borde dibujado,43.515607756838186
+16,escala impresa,9.352191162109374,59.73203325262924,plano situado 10 cm bajo el punto alto,39.94769673517236
+16,escala impresa,9.352191162109374,59.73203325262924,plano situado 20 cm bajo el punto alto,33.65132108149579
+16,"altura del anexo 60,9 cm",9.172830763219418,60.89999999999999,cota inferior del borde dibujado,46.11848548190164
+16,"altura del anexo 60,9 cm",9.172830763219418,60.89999999999999,plano situado 10 cm bajo el punto alto,42.430578355070075
+16,"altura del anexo 60,9 cm",9.172830763219418,60.89999999999999,plano situado 20 cm bajo el punto alto,36.003818948682664
+16,altura del IAPH 62 cm,9.01008699161391,62.00000000000001,cota inferior del borde dibujado,48.66292697990085
+16,altura del IAPH 62 cm,9.01008699161391,62.00000000000001,plano situado 10 cm bajo el punto alto,44.860238220938726
+16,altura del IAPH 62 cm,9.01008699161391,62.00000000000001,plano situado 20 cm bajo el punto alto,38.30854347088271
+64,escala impresa,9.352191162109374,59.732120344397764,cota inferior del borde dibujado,43.515905081381355
+64,escala impresa,9.352191162109374,59.732120344397764,plano situado 10 cm bajo el punto alto,39.94806972608996
+64,escala impresa,9.352191162109374,59.732120344397764,plano situado 20 cm bajo el punto alto,33.65183738963838
+64,"altura del anexo 60,9 cm",9.172844137585063,60.9,cota inferior del borde dibujado,46.118598862102345
+64,"altura del anexo 60,9 cm",9.172844137585063,60.9,plano situado 10 cm bajo el punto alto,42.43078065291104
+64,"altura del anexo 60,9 cm",9.172844137585063,60.9,plano situado 20 cm bajo el punto alto,36.004180010707564
+64,altura del IAPH 62 cm,9.010100128692425,61.99999999999999,cota inferior del borde dibujado,48.66304661549532
+64,altura del IAPH 62 cm,9.010100128692425,61.99999999999999,plano situado 10 cm bajo el punto alto,44.86045091788121
+64,altura del IAPH 62 cm,9.010100128692425,61.99999999999999,plano situado 20 cm bajo el punto alto,38.30891916759034

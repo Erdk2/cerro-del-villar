@@ -1,0 +1,121 @@
+{
+  "review_date": "2026-11-17",
+  "objective": "Localizar evidencia nueva, verificable y útil para el equipo excavador.",
+  "confirmed_new_discovery": false,
+  "coverage_complete": false,
+  "rows": [
+    {
+      "period": "2021 · Villa Rosa I",
+      "source": "T10",
+      "observed": "38 sondeos y geofísica previa; resultado negativo comunicado.",
+      "limitation": "Se refiere a las parcelas y profundidades estudiadas, no a todo el entorno."
+    },
+    {
+      "period": "2017 · geofísica",
+      "source": "T07",
+      "observed": "Magnetometría, georradar y geoeléctrica documentados.",
+      "limitation": "No disponemos de un polígono completo, digital y validado de cobertura."
+    },
+    {
+      "period": "2019 · entorno exterior",
+      "source": "G01",
+      "observed": "Dos sondeos al suroeste y perfiles GPR próximos; también perfiles junto a la costa.",
+      "limitation": "El exterior del recinto no puede darse por inexplorado. Falta reunir las trazas originales."
+    },
+    {
+      "period": "2022 · geoarqueología",
+      "source": "T08",
+      "observed": "Once sondeos documentados en la memoria de fase I.",
+      "limitation": "Un sondeo informa de su columna sedimentaria; no cubre toda el área entre sondeos."
+    },
+    {
+      "period": "2022 · magnetometría",
+      "source": "J03",
+      "observed": "La figura 1 muestra un mosaico prospectado y familias de orientaciones urbanas.",
+      "limitation": "Los espacios blancos no equivalen automáticamente a zonas nunca estudiadas. Sin área calculada."
+    },
+    {
+      "period": "2023 · georradar",
+      "source": "T09",
+      "observed": "Figura 2: prospección occidental y su interpretación; figura 11: entorno del sector 14.",
+      "limitation": "Son ventanas publicadas, no un inventario GIS completo de todas las pasadas."
+    },
+    {
+      "period": "2022–2023 · excavación",
+      "source": "T09",
+      "observed": "Sectores 11, 12 y 13 y relación con el antiguo sector 8 documentados.",
+      "limitation": "La ubicación y extensión deben cotejarse por campaña; no basta un único plano."
+    },
+    {
+      "period": "2025–2026 · sector meridional",
+      "source": "U08",
+      "observed": "La UMA documenta ocupación fenicia arcaica bajo la romana al sur.",
+      "limitation": "Ya conocido por el equipo. No presentarlo como nueva zona detectada por nuestro proyecto."
+    }
+  ],
+  "sector14": {
+    "status": "Sur documentado; suroeste, lectura provisional; posición exacta pendiente.",
+    "uma_2025": {"finding": "El balance de la UMA del 24/09/2025 sitúa la factoría romana de salazones en el sector sur e indica que fue detectada mediante geofísica en 2022. No precisa el cuadrante.", "url": "https://www.uma.es/sala-de-prensa/noticias/la-iv-campana-de-la-uma-en-el-cerro-del-villar-confirma-la-importancia-de-la-produccion-alfarera-del-asentamiento-en-epoca-punica/"},
+    "conflict": "Memoria fase II: relato suroeste en pp. 6 y 17; pie de figura 11 (p. 17), sureste. Las dos menciones pertenecen a la misma memoria.",
+    "figure_review": "Figura 2 (p. 4): plano general de prospección occidental, sin señal inequívoca del sondeo. Figura 11 (p. 17): ventana local de georradar con norte y escala. Se aprecian rótulos numéricos marginales rasterizados, no suficientemente legibles para validar un anclaje; tampoco se encuentra una correspondencia inequívoca entre ambas figuras.",
+    "corroboration": [
+      "U06",
+      "U08",
+      "G02"
+    ],
+    "action": "Solicitar plano georreferenciado original y confirmar orientación.",
+    "independent_check": "Las fotos de la Universidad de Marburg corroboran de forma independiente la pileta romana, pero no resuelven el cuadrante. Las referencias meridionales del proyecto tampoco fijan el sondeo.",
+    "chronology": "La colmatación de la pileta se sitúa a finales del IV o inicios del V d.C. (p. 18); no incorporar la pileta romana a una reconstrucción fenicia de 650 a.C.",
+    "sources": [
+      "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf#page=4",
+      "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf#page=6",
+      "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf#page=17",
+      "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf#page=18",
+      "https://www.uni-marburg.de/de/fb06/vfg/forschung/laufend/phoenizier"
+    ]
+  },
+  "boja_control": {
+    "source": "J01",
+    "vertices": [
+      [
+        369096,
+        4059940
+      ],
+      [
+        369344,
+        4059780
+      ],
+      [
+        369546,
+        4059576
+      ],
+      [
+        369258,
+        4059480
+      ],
+      [
+        369100,
+        4059550
+      ],
+      [
+        369080,
+        4059640
+      ],
+      [
+        369000,
+        4059800
+      ]
+    ],
+    "method": "Área plana por fórmula del cordón, cerrando A–B–C–D–E–F–G–A; sin transformación de datum.",
+    "calculated_m2": 130822,
+    "stated_m2": 132106,
+    "difference_m2": -1284,
+    "status": "La ficha municipal 019 publica 130.822 m², exactamente el área plana obtenida al cerrar en orden los siete vértices de la tabla del Decreto 108/1998. El texto del decreto declara 132.106 m²: una diferencia de 1.284 m². El catálogo confirma de forma independiente la cifra calculada, que ya estaba publicada. La coincidencia no identifica una ampliación, no permite deducir la orilla antigua ni rectificar límites administrativos. No se supone un datum no declarado."
+  },
+  "next_actions": [
+    "Reunir planos preventivos asociados al encauzamiento y cotejarlos con campañas posteriores.",
+    "Obtener contornos de prospección y trazas GPR con campaña, CRS y precisión.",
+    "Resolver sector 14 con el equipo y el plano original.",
+    "Cotejar delimitación BIC con original gráfico antes de cualquier ajuste del visor."
+  ]
+}

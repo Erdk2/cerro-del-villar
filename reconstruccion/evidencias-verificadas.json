@@ -1,0 +1,72 @@
+{
+  "revision": "2026-11-16",
+  "exhaustive": false,
+  "validated_by_excavators": false,
+  "production_status": "Geometría pendiente. Imágenes y vídeo anteriores no aprobados como restituciones.",
+  "items": [
+    {
+      "id": "paisaje",
+      "label": "La isla y el estuario",
+      "source": "Eduardo García Alfonso · 2017",
+      "title": "Aproximación a los fondeaderos fenicios de la bahía de Málaga y su evolución: paleogeografía y arqueología",
+      "locator": "Figura 3 · p. 354 impresa / 355 del PDF",
+      "url": "https://www.mazarron.es/export/sites/mazarron/es/ayuntamiento/.content/documentos/LIBRO-MAZARRON_LR.pdf#page=355",
+      "preview": "pdf",
+      "checked": "Figura vista y leyenda cotejada",
+      "period": "Siglos IX–III a. C.; no una fecha única",
+      "evidence": "El mapa distingue barras fluviales, marismas de extensión plausible y dunas. Incluye también elementos modernos como referencia.",
+      "decision": "El paisaje deberá responder a un estuario bajo. No trasladar al pasado la costa, las altitudes o las infraestructuras actuales.",
+      "missing": "Contorno y niveles de agua para una fase concreta, georreferenciación e incertidumbre. El mapa regional no fija una orilla exacta en 650 a. C.",
+      "secondary_url": "https://www.mazarron.es/export/sites/mazarron/es/ayuntamiento/.content/documentos/LIBRO-MAZARRON_LR.pdf#page=367",
+      "secondary_label": "Plano de sectores de 2008 · fig. 8, p. 366; requiere cotejo con T09"
+    },
+    {
+      "id": "sector",
+      "label": "Muros, calles y escala",
+      "source": "José Suárez Padilla y colaboradores · Junta de Andalucía",
+      "title": "Resumen de resultados de la fase II · campaña 2023, publicado en 2026",
+      "locator": "T09 · figura 8, p. 13; descripción de fases, pp. 15–16",
+      "url": "https://www.juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/37825/1/AAA_2023_583_suarezpadillajose_fase2cerrovillar_malaga.pdf#page=13",
+      "preview": "pdf",
+      "checked": "Plano visto; escala y orientación identificadas",
+      "period": "Distinguir subfases 2b y 2a del siglo VII a. C.",
+      "evidence": "El plano conecta los sectores 8 y 13. La designación Calle II es provisional: aproximadamente 1,4 m de ancho y 8,5 m documentados.",
+      "decision": "Usar el plano como base del sector; separar sus fases antes de levantar volúmenes.",
+      "missing": "Geometría digital, secciones y alturas reconstruibles. No completar los límites que la excavación deja abiertos.",
+      "secondary_url": "https://www.juntadeandalucia.es/cultura/tabula/handle/20.500.11947/37825",
+      "secondary_label": "Registro oficial, autoría y condiciones de uso"
+    },
+    {
+      "id": "chicago",
+      "label": "Lo publicado por Chicago",
+      "source": "David Schloen y Carolina López-Ruiz · ISAC 2024–2025",
+      "title": "Cerro del Villar Excavations",
+      "locator": "C01 · figuras 4–5, p. 13 impresa / 14 del PDF; figura 6, página siguiente",
+      "url": "https://isac-assets.s3.amazonaws.com/isac-publications/24-25_Annual_Report.pdf?VersionId=Az4Kj6wTz9lSjffCl91l.n.NyUfpgz39#page=14",
+      "preview": "pdf",
+      "checked": "Capítulo leído; figuras 1–6 vistas",
+      "period": "Campaña 2024 y estudio de materiales de 2025",
+      "evidence": "Ortofoto con escala y almacén con recipientes fragmentados in situ. Interpretación preliminar comercial y artesanal del sector.",
+      "decision": "Contrastar el modelo con la excavación. La reconstrucción artística de la figura 6 es una interpretación, no un levantamiento medido.",
+      "missing": "Modelos y medidas utilizables. Se documentan escaneos 3D de objetos en 2025, pero aquí no se dispone de sus archivos.",
+      "secondary_url": "https://isac.uchicago.edu/publications/annual-report-2024-2025",
+      "secondary_label": "Publicación oficial del ISAC"
+    },
+    {
+      "id": "vivienda",
+      "label": "Una vivienda concreta",
+      "source": "Ana Delgado y colaboradores · publicación registrada en UAB",
+      "title": "Arquitectura doméstica en el Cerro del Villar: uso y función del espacio en el edificio 2",
+      "locator": "Publicación de 2014, pp. 900–905; copia de autor con paginación distinta",
+      "url": "https://portalrecerca.uab.cat/es/publications/arquitectura-dom%C3%A9stica-en-en-cerro-del-villar-uso-y-funci%C3%B3n-del-e/",
+      "preview": "link",
+      "checked": "Registro contrastado y texto de autor consultado; plano pendiente",
+      "period": "Edificio 2 · siglo VII a. C.; fases por cotejar",
+      "evidence": "El estudio describe siete espacios, técnicas constructivas y materiales asociados a una vivienda excavada.",
+      "decision": "Candidata para la escena doméstica. No situar automáticamente estas actividades en el sector comercial de Chicago.",
+      "missing": "Planta cotejada, versión final y elección de estancia/fase. El telar continúa fuera de las escenas: no se ha contrastado evidencia local que permita representarlo.",
+      "secondary_url": "https://www.academia.edu/11997573/Arquitectura_dom%C3%A9stica_en_el_Cerro_del_Villar_uso_y_funci%C3%B3n_del_espacio_en_el_edificio_2",
+      "secondary_label": "Copia de autor consultada · edición pendiente de cotejo"
+    }
+  ]
+}

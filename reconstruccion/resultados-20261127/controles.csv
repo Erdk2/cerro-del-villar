@@ -1,0 +1,9 @@
+id,referencia,uso,x_detalle,y_detalle,x_general,y_general
+1,esquina superior del muro de fachada al otro lado de la calle,ajuste,380,172,369,52
+2,encuentro superior del muro opuesto de la misma habitación,control,553,172,451,42
+3,encuentro inferior del muro de fachada con la traviesa,control,380,349,375,132
+4,encuentro inferior del muro opuesto con la misma traviesa,ajuste,554,337,457,117
+5,encuentro del tabique interior con la traviesa,control,452,347,409,128
+6,quiebro superior del muro del lado de las ánforas,ajuste,243,178,294,52
+7,quiebro intermedio del mismo muro hacia el puesto,ajuste,239,286,304,99
+8,extremo libre del tabique interior al otro lado de la calle,control,452,243,405,77

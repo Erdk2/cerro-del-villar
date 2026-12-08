@@ -1,0 +1,4 @@
+pieza,pagina_pdf,pixeles_por_punto,borde_izq_x,borde_der_x,cima_asa_y,borde_y,altura_sobre_diametro,limite_inferior,limite_superior
+"Cerro del Villar, fig. 82f",126,1.28,205,614,423,485,0.152,0.14,0.163
+"La Pancha, fig. 13 superior",19,1.35,180,628,563,654,0.203,0.192,0.214
+"La Pancha, fig. 13 inferior",19,1.35,198,604,807,861,0.133,0.122,0.144

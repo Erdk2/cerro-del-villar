@@ -1,0 +1,10 @@
+descripcion,x_Aubet,y_Aubet,x_IAPH,y_IAPH,umbral_Aubet,umbral_IAPH,siluetas_Aubet,siluetas_IAPH,interseccion_union,segunda_foto,giro_dibujo_grados,primera_eleccion_reciproca
+Fragmento superior,280,137,669,389,168,136,11,16,0.9376,0.8477,201,True
+Fractura escalonada,182,356,838,355,168,136,11,16,0.9355,0.8601,138,True
+Fragmento con abertura,275,440,764,305,168,136,11,16,0.9384,0.8636,354,True
+Fragmento superior,280,137,669,389,155,125,11,16,0.9348,0.8472,201,True
+Fractura escalonada,182,356,838,355,155,125,11,16,0.9375,0.8581,138,True
+Fragmento con abertura,275,440,764,305,155,125,11,16,0.9429,0.8694,354,True
+Fragmento superior,280,137,669,389,175,140,11,16,0.929,0.8507,198,True
+Fractura escalonada,182,356,838,355,175,140,11,16,0.9296,0.8631,138,True
+Fragmento con abertura,275,440,764,305,175,140,11,16,0.9408,0.8726,354,True
