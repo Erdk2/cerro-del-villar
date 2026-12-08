@@ -1,30 +1,36 @@
-# Cerro del Villar · reconstrucción interpretativa
+# Cerro del Villar · Rebuilding a Lost Phoenician Island
 
-Sitio web estático para explorar el **Cerro del Villar**, la antigua isla fenicia de la desembocadura del Guadalhorce (Málaga), habitada aproximadamente entre los siglos VIII y VI a. C.
+*2,600 years ago, Phoenician sailors built a town on an island at the mouth of the Guadalhorce River, in what is now Málaga, Spain. Today the island is gone, buried under river silt and farmland. This project brings it back to the screen.*
 
-Reúne en un solo lugar:
+## About
 
-- **Mapa** del yacimiento con sectores, cortes y campañas de excavación.
-- **Reconstrucciones interpretativas** del asentamiento hacia el 650 a. C.: imágenes y vídeos de vuelo generados con IA (Google Gemini y Google Flow) a partir de lo publicado.
-- **Fichas de investigación**: análisis de piezas, fauna, ánforas, talleres e inundaciones, con su razonamiento y su grado de certeza.
-- **Catálogo de fuentes**: memorias, artículos y publicaciones citadas, con enlace a su ubicación pública cuando existe.
+In the 8th century BC, Phoenician traders from the eastern Mediterranean founded a town on a small island in the Guadalhorce estuary. They built houses, workshops and markets, made pottery, and traded wine and fish across the sea. Centuries of river sediment later swallowed the coastline, and the island disappeared into the plain.
 
-## Aviso
+**Cerro del Villar** is an open, static website that brings decades of excavation work together into a single interactive experience:
 
-Las reconstrucciones son **hipótesis visuales**, no resultados arqueológicos. No sustituyen a las publicaciones científicas ni a los informes oficiales de excavación, que deben consultarse en sus fuentes originales.
+- 🗺️ **Interactive map** of excavation sectors, trenches and campaigns.
+- 🎬 **AI-generated reconstructions**: images and cinematic fly-throughs of the island as it may have looked around 650 BC, created with Google Gemini and Google Flow from the published evidence.
+- 🔎 **Research files** that follow the evidence, from a single amphora to animal bones and flood layers, and state clearly what is known, what is inferred and what remains uncertain.
+- 📚 **Source catalogue** linking each claim to the published research.
 
-Este repositorio **no incluye material con derechos de terceros**: ni libros, ni artículos, ni memorias en PDF, ni láminas, fotografías o planos publicados. Esas obras se citan con su referencia y su enlace público. Algunas páginas pueden mostrar referencias sin enlace porque la copia de trabajo no se publica.
+## Disclaimer
 
-## Uso
+The reconstructions are **visual hypotheses**, not archaeological findings. They do not replace the scientific publications or the official excavation reports, which should be consulted at their original sources.
 
-Es un sitio estático. Para verlo en local:
+This repository **does not include any third-party copyrighted material**: no books, articles or reports in PDF, and no published plates, photographs, plans or drawings. Those works are cited with their reference and their public link. Because the private working copies are not published, some references appear without a link and the site's full-text search is empty.
+
+The research files themselves are written in Spanish.
+
+## Running locally
+
+It is a static site. To view it locally:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-y abre <http://localhost:8000/>.
+Then open <http://localhost:8000/>.
 
-## Créditos
+## Credits
 
-Las campañas de excavación, informes y publicaciones citadas pertenecen a sus autores e instituciones (Universidad de Málaga, Junta de Andalucía y otros), como se indica en cada ficha.
+The excavation campaigns, reports and publications cited belong to their authors and institutions (University of Málaga, Junta de Andalucía and others), as stated in each file.
