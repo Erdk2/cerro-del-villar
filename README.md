@@ -21,6 +21,18 @@ This repository **does not include any third-party copyrighted material**: no bo
 
 The research files themselves are written in Spanish.
 
+## Languages
+
+The home page and the map are available in English (`/en.html`, `/mapa-en.html`) and Spanish. The detailed research files are currently in Spanish.
+
+## Contributing
+
+Contributions are welcome: translations, corrections to the research files, new sources, and improvements to the viewer. See the open issues labelled **good first issue**, or open a new issue to discuss a change.
+
+## License
+
+Code: MIT (`LICENSE`). Original texts, data and reconstructions: CC BY 4.0 (`LICENSE-CONTENT.md`). Third-party works cited keep their own licenses.
+
 ## Running locally
 
 It is a static site. To view it locally:
